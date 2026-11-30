@@ -1,8 +1,8 @@
 {
-  "totalBtc": 851305,
+  "totalBtc": 852500,
   "debtUsd": 6754000000,
-  "cashUsd": 4820000000,
-  "lastUpdated": "2026-11-22",
+  "cashUsd": 4520600000,
+  "lastUpdated": "2026-11-29",
   "strcFutureRatePct": 12.0,
   "newStrcDivs": [
     {
@@ -192,6 +192,14 @@
       "btcQty": -3263.6,
       "btcBuyPrice": 64898,
       "buyback": true
+    },
+    {
+      "date": "2026-11-29",
+      "shares": -2316243,
+      "principal": -231624300,
+      "btcQty": -3795.0,
+      "btcBuyPrice": 59842,
+      "buyback": true
     }
   ],
   "faqs": [
@@ -237,10 +245,10 @@
     }
   ],
   "strive": {
-    "totalBtc": 43404,
+    "totalBtc": 43452,
     "debtUsd": 0,
-    "cashUsd": 462400000,
-    "strcHoldingsUsd": 47268000,
+    "cashUsd": 461800000,
+    "strcHoldingsUsd": 49945000,
     "sataFutureRatePct": 13.0,
     "newSataDivs": [
       {
@@ -294,9 +302,18 @@
         "btcBuyPrice": 69853,
         "asterisk": false,
         "approx": true
+      },
+      {
+        "date": "2026-11-27",
+        "shares": 32801,
+        "principal": 3280100,
+        "btcQty": 52.7,
+        "btcBuyPrice": 62257,
+        "asterisk": false,
+        "approx": true
       }
     ],
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-11-27",
     "newSataTranches": [
       {
         "date": "2026-05-19",
@@ -409,6 +426,10 @@
     ]
   },
   "swc": {
+    "totalBtc": 2905,
+    "debtGbp": 19200000,
+    "cashGbp": 0,
+    "lastUpdated": "2026-11-19",
     "futureRatePct": 12.0,
     "newMoreDivs": [],
     "newMoreTranches": [
